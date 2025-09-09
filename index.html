@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sri Papathiamman Steels & Pipes</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif;}
+    html{scroll-behavior:smooth;}
+    body{background:#f4f4f4;color:#333;}
+
+    nav{
+      position:fixed;top:0;left:0;width:100%;
+      background:#111;color:#fff;padding:10px 40px;
+      display:flex;justify-content:space-between;align-items:center;
+      z-index:1000;
+    }
+    .logo-area{display:flex;align-items:center;gap:10px;}
+    .logo-area img{height:40px;width:auto;}
+    .logo-area h1{font-size:20px;}
+
+    nav ul{list-style:none;display:flex;gap:25px;}
+    nav a{text-decoration:none;color:#fff;transition:.3s;}
+    nav a:hover{color:#ffb400;}
+
+    section{padding:100px 10%;min-height:100vh;position:relative;}
+
+    /* Hero Section */
+    .hero{
+      background:url('fac3.jpg') center/cover no-repeat;
+      display:flex;flex-direction:column;justify-content:center;align-items:center;
+      color:#fff;text-align:center;position:relative;
+    }
+    .hero::after{
+      content:"";position:absolute;top:0;left:0;width:100%;height:100%;
+      background:rgba(0,0,0,0.35);
+    }
+    .hero h2,.hero p{z-index:1;position:relative;}
+    .hero h2{font-size:50px;margin-bottom:15px;}
+    .hero p{font-size:20px;}
+
+    /* About */
+    .about{
+      background:url('https://share.google/images/rdJrr9A9P3CHkW4Ph') center/cover no-repeat;
+      background-attachment:fixed;
+      color:#fff;
+    }
+    .about::after{
+      content:"";position:absolute;top:0;left:0;width:100%;height:100%;
+      background:rgba(0,0,0,0.3);
+      z-index:0;
+    }
+    .about h2{text-align:center;font-size:28px;margin-bottom:20px;position:relative;z-index:1;}
+    .about p{font-size:18px;line-height:1.6;background:rgba(0,0,0,0.45);padding:20px;border-radius:12px;position:relative;z-index:1;}
+
+    /* Products */
+    #products{background:#fafafa;}
+    #products h2{text-align:center;margin-bottom:30px;}
+    .products{
+      display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:30px;
+    }
+    .card{
+      background:#fff;border-radius:15px;box-shadow:0 4px 10px rgba(0,0,0,0.1);
+      transition:.3s;overflow:hidden;
+    }
+    .card img{width:100%;height:200px;object-fit:cover;}
+    .card h3{margin:15px;color:#ff6600;}
+    .card p{margin:0 15px 20px;font-size:15px;}
+    .card:hover{transform:translateY(-8px);box-shadow:0 8px 20px rgba(0,0,0,0.2);}
+
+    /* Enquiry */
+    .enquiry{background:linear-gradient(135deg,#fdfdfd,#f1f1f1);padding:50px;border-radius:20px;box-shadow:0 6px 18px rgba(0,0,0,0.1);}
+    .enquiry h2{text-align:center;margin-bottom:25px;color:#333;}
+    form{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+    input,button{padding:15px;border:none;border-radius:10px;font-size:16px;}
+    input{background:#fff;box-shadow:0 2px 5px rgba(0,0,0,0.05);}
+    button{grid-column:span 3;background:#ff6600;color:#fff;cursor:pointer;font-weight:bold;transition:.3s;}
+    button:hover{background:#e65500;}
+
+    /* Contact */
+    .contact{background:#222;color:#eee;}
+    .contact h2{text-align:center;margin-bottom:20px;}
+    .contact p{text-align:center;font-size:18px;}
+    .contact a{color:#ffb400;text-decoration:none;}
+    .contact a:hover{text-decoration:underline;}
+
+    footer{background:#111;color:#bbb;text-align:center;padding:15px;}
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo-area">
+      <img src="logo1.png" alt="Logo">
+      <h1>Sri Papathiamman Steels & Pipes</h1>
+    </div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#enquiry">Enquiry</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Strong Pipes, Strong Future</h2>
+    <p>Quality Steel Cots, Ropes & Straps for 10+ Years</p>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>We have steel cots and have been in this business for over 10 years. 
+    We supply both wholesale and retail. Along with the cots, we also provide ropes and straps of good quality.</p>
+
+    <p>🛠️ எங்களது சேவைகள்</p>
+
+<p>எங்களிடம் உயர்தர இரும்புக் கட்டில்கள் மொத்தமாகவும் சில்லறையாகவும் கிடைக்கின்றன.</p>
+
+<p>✔️ கட்டிலுக்கு தேவையான நாடா & கயிறு எங்களிடம் எப்போதும் ஸ்டாக்கில் உள்ளது.</p>
+
+<p>✔️ நீங்கள் பைப்புகளை வழங்கினால், அதனை வெட்டி, வெல்டிங் செய்து, தயாரான கட்டிலாக மாற்றி கொடுக்கிறோம்.</p>
+
+<p>✔️ 10+ வருட அனுபவம் கொண்ட நம்பகமான சேவை.</p>
+
+<p>✔️ தமிழ்நாடு முழுவதும் டெலிவரி வசதி.</p>
+
+<p>💡 நம்பகமான தரமும் நீடித்த பயன்பாட்டும் — அதுவே எங்களது வாக்குறுதி!</p>
+  </section>
+
+  <!-- Products -->
+  <section id="products">
+    <h2>Our Products</h2>
+    <div class="products">
+      <div class="card">
+        <img src="fac1.jpg" alt="Steel Cot">
+        <h3> Kairu Kattil</h3>
+        <p>Durable and long-lasting steel cots.</p>
+      </div>
+      <div class="card">
+        <img src="fac2.jpg" alt="Naada">
+        <h3>Naada</h3>
+        <p>High-quality ropes and straps for multiple uses.</p>
+      </div>
+      <div class="card">
+        <img src="fac3.jpg" alt="Steel Pipes">
+        <h3>Round pipes</h3>
+        <p>Strong and flexible straps.</p>
+      </div>
+      <div class="card">
+        <img src="fac4.jpg" alt="Pipes">
+        <h3>Pipes</h3>
+        <p>Premium steel pipes for industrial and domestic use.</p>
+      </div>
+      <div class="card">
+        <img src="fac5.jpg" alt="Pipes">
+        <h3>Kattil</h3>
+        <p>Strong pipes and Strong Weldings</p>
+      </div>
+      <div class="card">
+        <img src="img3.png" alt="Pipes">
+        <h3>Naada Kattil</h3>
+        <p> The straps (naada) are manufactured from nylon material.</p>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Enquiry -->
+  <section id="enquiry">
+    <div class="enquiry">
+      <h2>Enquiry Form</h2>
+      <form action="https://formspree.io/f/mjkejzyr" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="tel" name="mobile" placeholder="Mobile Number" required>
+        <input type="text" name="district" placeholder="District" required>
+        <button type="submit">Submit Enquiry</button>
+      </form>
+    </div>
+   <center>
+  <h1>"Crafted with strength. Delivered with care."</h1>
+</center>
+
+<div class="card">
+  <img src="fac6.jpg" alt="Trust">
+</div>
+
+<style>
+  .card {
+    text-align: center;
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    max-width: 500px;
+    margin: 20px auto;
+  }
+
+  .card img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 12px;
+  }
+</style>
+
+
+ <!-- Contact -->
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+  <p>9659221225<br>
+    8838445726<br>
+    Sri Papathiamman Steels & Pipes<br>
+  491, Pallam SSP Nagar, Periyasemur, Kadirampatti,<br>
+  Erode, Tamil Nadu - 638107</p>
+
+  <!-- Google Maps Embed -->
+  <div style="margin-top:20px; display:flex; justify-content:center;">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3914.123456789012!2d77.727356!3d11.341036!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba96f9b1234567%3A0x89abcdef12345678!2sSri%20Papathiamman%20Steels%20%26%20Pipes!5e0!3m2!1sen!2sin!4v1693808899999!5m2!1sen!2sin" 
+      width="100%" height="350" style="border:0; border-radius:12px;" allowfullscreen="" loading="lazy" 
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+
+  <p style="margin-top:15px;">
+    <a href="https://maps.app.goo.gl/wsKXwS6HdzEPDAaD7" target="_blank">📍 View on Google Maps</a>
+  </p>
+</section>
+
+  <footer>
+    <p>© 2025 Sri Papthiamman Steels & Pipes | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
